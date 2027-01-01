@@ -212,7 +212,7 @@ jobs:
           done <<< "${declared_toolchains}"
 
       - name: Cache Cargo data
-        uses: Swatinem/rust-cache@e18b497796c12c097a38f9edb9d0641fb99eee32 # v2
+        uses: Swatinem/rust-cache@40880b8e0c0c94957362ab1608d2c2b424e2f026 # v2
         with:
           prefix-key: "v1-rust-source-fresh"
           cache-targets: false
